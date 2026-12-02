@@ -65,26 +65,29 @@
     position:fixed;
     right:clamp(16px,2.6vw,40px);
     bottom:max(18px,env(safe-area-inset-bottom));
-    font-size:clamp(13px,1.7vw,19px);
-    letter-spacing:.26em;
-    color:#e8c874;
-    text-shadow:0 0 18px rgba(232,200,116,.5),0 0 46px rgba(232,180,80,.22);
+    font-size:clamp(15px,1.95vw,23px);
+    letter-spacing:.18em;
+    color:#ffe4a3;
+    text-shadow:
+      0 0 20px rgba(255,212,120,.75),
+      0 0 54px rgba(255,175,60,.35),
+      0 2px 18px rgba(0,0,0,.82);
     pointer-events:none;
     text-align:right;
     white-space:nowrap;
+    animation:signGlow 4.2s ease-in-out infinite;
   }
-  .signature::before{
-    content:"—";
-    margin-right:.5em;
-    color:rgba(232,200,116,.42);
+  @keyframes signGlow{
+    0%,100%{opacity:.9}
+    50%{opacity:1;text-shadow:0 0 26px rgba(255,226,150,.95),0 0 70px rgba(255,180,70,.5),0 2px 18px rgba(0,0,0,.85)}
   }
   .signature .to{
     font-family:Georgia,"Times New Roman",serif;
     font-style:italic;
-    font-size:.88em;
-    letter-spacing:.14em;
-    margin-right:.34em;
-    color:rgba(232,200,116,.66);
+    font-size:.92em;
+    letter-spacing:.1em;
+    margin-right:.14em;
+    color:rgba(255,228,163,.85);
   }
 
   .music-btn{
@@ -201,7 +204,7 @@
     <h1><span>Merry</span> <span>Christmas</span></h1>
     <p class="sub">愿这一树的灯火，照亮你今年所有的愿望</p>
   </div>
-  <div class="signature" id="signature"><span class="to">To:</span>小哭包</div>
+  <div class="signature" id="signature"><span class="to">To：</span>小哭包</div>
 </div>
 <button class="music-btn" id="musicBtn" title="圣诞音乐 开/关" aria-label="圣诞音乐开关">♪</button>
 
